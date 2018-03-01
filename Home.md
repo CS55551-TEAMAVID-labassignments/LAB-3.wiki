@@ -67,8 +67,9 @@ After completing the login process the user is directed to main activity page wh
 
 By clicking on camera button we get device interface camera. With this we can take pictures and can store them in local device storage.
 
-https://github.com/CS55551-TEAMAVID-labassignments/LAB-3/blob/master/documentation/camera.png
- 
+![](https://github.com/CS55551-TEAMAVID-labassignments/LAB-3/blob/master/documentation/camera.png) 
+
+
 References:
 https://firebase.google.com/docs/?authuser=0
 https://developers.facebook.com/apps/224386024802735/dashboard/
